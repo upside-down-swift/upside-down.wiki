@@ -13,4 +13,5 @@ https://www.mikeash.com/pyblog/friday-qa-2014-08-15-swift-name-mangling.html
 https://medium.com/@slavapestov/the-secret-life-of-types-in-swift-ff83c3c000a5
 https://medium.com/@slavapestov/how-to-talk-to-your-kids-about-sil-type-use-6b45f7595f43
 
+https://harlanhaskins.com/2017/01/08/building-a-compiler-with-swift-in-llvm-part-1-introduction-and-the-lexer.html
 // FIXME: Docker buildkitd links?
