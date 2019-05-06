@@ -15,4 +15,6 @@ https://medium.com/@slavapestov/how-to-talk-to-your-kids-about-sil-type-use-6b45
 
 https://harlanhaskins.com/2017/01/08/building-a-compiler-with-swift-in-llvm-part-1-introduction-and-the-lexer.html    
 https://nshipster.com/homebrew/    
+http://www.cappuccino.dev  
+https://github.com/cappuccino/cappuccino/  
 // FIXME: Docker buildkitd links?
